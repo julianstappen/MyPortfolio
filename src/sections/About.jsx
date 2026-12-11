@@ -8,7 +8,6 @@ const SKILLS = [
   { name: 'CSS3 / Tailwind', level: 90, color: '#38bdf8' },
   { name: 'JavaScript', level: 85, color: '#fbbf24' },
   { name: 'React', level: 88, color: '#61dafb' },
-  { name: 'Framer Motion', level: 75, color: '#a855f7' },
   { name: 'Figma / UI Design', level: 70, color: '#f471b5' },
 ]
 

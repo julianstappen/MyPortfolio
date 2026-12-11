@@ -5,11 +5,11 @@ import { ExternalLink, Github, ArrowUpRight } from 'lucide-react'
 const PROJECTS = [
   {
     number: '01',
-    title: 'NovaDash',
-    category: 'Dashboard UI',
+    title: 'TelkomSchool',
+    category: 'School Profile',
     description:
-      'A real-time analytics dashboard built for SaaS products. Features live data visualization, dark/light theming, and responsive layouts with smooth data transitions.',
-    tech: ['React', 'Recharts', 'Tailwind', 'WebSocket'],
+      'A responsive school profile website for SMK Telkom Lampung, designed to showcase the schools identity, information, and educational environment through a clean and modern interface.',
+    tech: ['HTML', 'CSS', 'Tailwind', 'Javasript'],
     color: '#00f5ff',
     gradient: 'from-cyan-500/10 to-transparent',
     live: 'https://novadash.demo.com',
